@@ -1,3 +1,3 @@
 # Demo 2
 
-PLease work 1st try
+Please work 1st try
